@@ -1,0 +1,32 @@
+{
+  "name": "yugioh-lp-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord para manejar Life Points en duelos de Yu-Gi-Oh",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "deploy": "ts-node src/deploy-commands.ts"
+  },
+  "keywords": [
+    "discord",
+    "yugioh",
+    "bot"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "@noble/ciphers": "^1.0.0",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
